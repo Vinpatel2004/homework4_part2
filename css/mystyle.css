@@ -1,0 +1,199 @@
+/*
+Full Name: Vin Sanjaykumar Patel
+File: mystyle.css
+GUI Assignment: HW4 Part 2 - jQuery UI Slider and Tab Widgets
+Email: vin_patel@student.uml.edu
+Date: Nov 24, 2025
+Copyright (c) 2025 by Vin. All rights reserved. May be freely copied or
+excerpted for educational purposes with credit to the author.
+Description: In the Part 2: CSS file it is same as Part 1 but with minimal 
+changes for styling the webpage with jQuery UI sliders, tabs, and 
+validation error messages.
+
+Citation:
+Citation:
+1) https://www.w3schools.com/js/default.asp
+2) https://jqueryvalidation.org/
+3) chapter 3 from the instruction PDF: https://jesseheines.com/~heines/91.461/91.461-2015-16f/461-assn/jQueryUI1.8_Ch03_TabsWidget.pdf
+4) chapter 6 from the instruction PDF: https://jesseheines.com/~heines/91.461/91.461-2015-16f/461-assn/jQueryUI1.8_Ch06_SliderWidget.pdf
+5) the instruction PDF for HW4 assignment includes all various links and references for UI widgets and validation.
+*/
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: sandybrown;
+    text-align: left;
+    padding: 20px;
+}
+
+h2 {
+    color: #0a2854;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #0a2854;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+#tabs {
+    background-color: white;
+    border-radius: 8px;
+    padding: 10px;
+    box-shadow: 0 2px 8px black;
+}
+
+form {
+    background-color: #fefefee0;
+    display: inline-block;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin: 15px 0;
+}
+
+input {
+    padding: 6px;
+    width: 200px;
+    border: 1px solid lightgrey;
+    border-radius: 4px;
+    display: block;
+    margin-top: 5px;
+}
+
+.slider {
+    width: 200px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+button {
+    margin-top: 10px;
+    margin-right: 10px;
+    padding: 8px 16px;
+    background-color: #0a2854;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d3570;
+}
+
+/* jQuery Validation error styling */
+label.error {
+    color: red;
+    background: #f6bfc6;
+    border: 1px solid #f6bfc6;
+    padding: 6px;
+    border-radius: 6px;
+    margin-top: 5px;
+    display: block;
+    font-size: 14px;
+    width: 200px;
+}
+
+input.error {
+    border: 2px solid red;
+}
+
+/* Tab controls styling */
+.tab-controls {
+    background-color: #fefefee0;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    display: inline-block;
+}
+
+#tab-checkboxes {
+    margin: 10px 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#tab-checkboxes label {
+    display: block;
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+#tab-checkboxes input[type="checkbox"] {
+    width: auto;
+    display: inline;
+    margin-right: 5px;
+}
+
+/* Table container styling */
+.table-container {
+    max-height: 60vh;
+    overflow: auto;
+    margin: 20px auto;
+    width: fit-content;
+    border: 1px solid #ccccccac;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px lightgrey;
+}
+
+
+th {
+    background-color: #0a2854;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+td:first-child, th:first-child {
+    position: sticky;
+    left: 0;
+    background-color: #0a2854;
+    color: white;
+    z-index: 1;
+}
+
+th, td {
+    border: 1px solid #ccccccac;
+    padding: 6px 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) td {
+    background-color: white;
+}
+
+tr:nth-child(odd) td {
+    background-color: white;
+}
+
+#preview-table {
+    overflow-x: auto;
+    max-width: 100%;
+    display: block;
+}
+
+/* Close button for tabs */
+.ui-tabs .ui-tabs-nav li .ui-icon-close {
+    float: left;
+    margin: 0.4em 0.2em 0 0;
+    cursor: pointer;
+}
+
+.ui-tabs .ui-tabs-nav li {
+    position: relative;
+}
+
+#tabs .ui-tabs-panel {
+    overflow-x: auto;
+    max-width: 100%;
+}

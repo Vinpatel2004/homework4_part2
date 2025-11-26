@@ -1,0 +1,81 @@
+<!--
+Full Name: Vin Sanjaykumar Patel
+File: index.html
+GUI Assignment: HW4 Part 2 - jQuery UI Slider and Tab Widgets
+Email: vin_patel@student.uml.edu
+Date: Nov 24, 2025
+Copyright (c) 2025 by Vin. All rights reserved. May be freely copied or
+excerpted for educational purposes with credit to the author.
+Description: In Part 2 of HTML file for the webpage it is using jQuery UI sliders 
+and tabs with the jQuery Validation plugin from part 1 for input validation .
+
+Citation:
+1) https://www.w3schools.com/js/default.asp
+2) https://jqueryvalidation.org/
+3) chapter 3 from the instruction PDF: https://jesseheines.com/~heines/91.461/91.461-2015-16f/461-assn/jQueryUI1.8_Ch03_TabsWidget.pdf
+4) chapter 6 from the instruction PDF: https://jesseheines.com/~heines/91.461/91.461-2015-16f/461-assn/jQueryUI1.8_Ch06_SliderWidget.pdf
+5) the instruction PDF for HW4 assignment includes all various links and references for UI widgets and validation.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Interactive Multiplication Table - Part 2</title>
+        <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/smoothness/jquery-ui.css">
+        <link rel="stylesheet" href="css/mystyle.css">
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+        <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+    </head>
+
+    <body>
+        <h2>Please enter the table ranges</h2>
+
+        <div id="tabs">
+            <ul>
+                <li><a href="#input-tab">Input Form</a></li>
+            </ul>
+
+            <div id="input-tab">
+                <form id="table_form">
+                    <label>Minimum Column Value 
+                        <input type="number" id="minColumn" name="minColumn" value="4">
+                        <div id="slider-minColumn" class="slider"></div>
+                    </label>
+
+                    <label>Maximum Column Value 
+                        <input type="number" id="maxColumn" name="maxColumn" value="7">
+                        <div id="slider-maxColumn" class="slider"></div>
+                    </label>
+
+                    <label>Minimum Row Value 
+                        <input type="number" id="minRow" name="minRow" value="2">
+                        <div id="slider-minRow" class="slider"></div>
+                    </label>
+
+                    <label>Maximum Row Value 
+                        <input type="number" id="maxRow" name="maxRow" value="12">
+                        <div id="slider-maxRow" class="slider"></div>
+                    </label>
+
+                    <button type="submit" id="generateButton">Generate Table</button>
+                </form>
+
+                <div id="preview-container">
+                    <h3>Live Table Preview</h3>
+                    <div id="preview-table"></div>
+                </div>
+
+                <div class="tab-controls">
+                    <h3>Tab Management</h3>
+                    <button type="button" id="deleteAllTabs">Delete All Tables</button>
+                    <div id="tab-checkboxes"></div>
+                    <button type="button" id="deleteSelectedTabs">Delete Selected Tables</button>
+                </div>
+            </div>
+        </div>
+
+        <script src="js/mytable.js"></script>
+    </body>
+</html>
